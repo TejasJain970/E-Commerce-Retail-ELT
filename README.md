@@ -55,18 +55,18 @@ Retail SQL Project/
 │       ├── orders.csv                 # 2,500 rows (3.0% duplicates, NULL payments, TEST_USER)
 │       └── order_items.csv            # 4,548 line items
 ├── screenshots/                       # Snowsight & Power BI visuals
-│   ├── screenshot_1.png               # Snowflake DB & schema hierarchy
-│   ├── screenshot_2.png               # Snowsight SEM_REVENUE_SUMMARY query output
-│   ├── screenshot_3.png               # Power BI 3-visual executive dashboard
-│   └── screenshot_4.png               # Power BI Semantic Layer model view
+│   ├── screenshot_1.png               # Snowsight DB & schema hierarchy (RAW, STAGING, ANALYTICS)
+│   ├── screenshot_2.png               # Snowsight query output on SEM_REVENUE_SUMMARY
+│   ├── screenshot_3.png               # Power BI 3-visual dashboard (Revenue, Category, Segments)
+│   └── screenshot_4.png               # Power BI Model View (3 imported SEM_* views)
 ├── scripts/
 │   ├── generate_retail_data.py        # Reproducible Python dataset generator (SEED = 42)
 │   └── load_to_snowflake.py           # Truncate + PUT + COPY INTO loader with row-count QA
 └── sql/
     ├── 01_snowflake_setup.sql         # Warehouse, DB, schemas, CSV file format, RAW tables
     ├── 02_staging_transforms.sql      # STAGING views for cleaning and deduplication
-    ├── 03_analytics_and_semantics.sql # Star Schema tables + governed SEM_* views
-    └── 04_snowflake_features_and_qa.sql # Cloning, Time Travel, Caching & 6 BI queries
+    ├── 03_analytics_and_semantics.sql # Star Schema tables + 4 governed SEM_* views
+    └── 04_snowflake_features_and_qa.sql # Feature demos + 6 BI insight queries on SEM_* views
 ```
 
 ---
@@ -144,7 +144,9 @@ SNOWFLAKE_SCHEMA=RAW
 5. **Build `ANALYTICS` Star Schema & Semantic Views:**
    Run [`sql/03_analytics_and_semantics.sql`](sql/03_analytics_and_semantics.sql) in Snowsight.
 6. **Run Snowflake Feature Demos & Business Insight Queries:**
-   Run [`sql/04_snowflake_features_and_qa.sql`](sql/04_snowflake_features_and_qa.sql) in Snowsight and export any of the 6 insight queries to CSV or connect Power BI directly to `RETAIL_ANALYTICS_DB.ANALYTICS.SEM_*`.
+   Run [`sql/04_snowflake_features_and_qa.sql`](sql/04_snowflake_features_and_qa.sql) in Snowsight to execute the Cloning, Time Travel, and Caching demos plus all **6 BI insight queries** across the four `SEM_*` views.
+7. **Build the Power BI Report (Optional):**
+   In Power BI Desktop, connect to `RETAIL_ANALYTICS_DB.ANALYTICS` in **Import** mode and select `SEM_REVENUE_SUMMARY`, `SEM_CATEGORY_PERFORMANCE`, and `SEM_CUSTOMER_METRICS` (kept unlinked in Model View as shown in [`screenshots/screenshot_4.png`](screenshots/screenshot_4.png)) to reproduce the 3-visual executive dashboard in [`screenshots/screenshot_3.png`](screenshots/screenshot_3.png) (optionally include `SEM_PAYMENT_METHODS` for a 4th visual).
 
 ---
 
@@ -169,12 +171,16 @@ Verified metrics from executing the full pipeline on the generated dataset (`202
 
 ### Screenshots
 
-#### Snowflake Schema Hierarchy & Snowsight Query Results
+#### 1. Snowflake Schema Hierarchy & Snowsight Query Results
+*Object explorer showing `RAW`, `STAGING`, and `ANALYTICS` layers (`screenshot_1.png`) and monthly KPI output from `SEM_REVENUE_SUMMARY` (`screenshot_2.png`):*
+
 ![Snowflake Database and Schema Hierarchy](screenshots/screenshot_1.png)
 
 ![Snowsight Revenue Summary Results](screenshots/screenshot_2.png)
 
-#### Power BI Executive Dashboard & Semantic Layer Model
+#### 2. Power BI Executive Dashboard & Semantic Model View
+*3-visual Power BI report built on the Semantic Layer (`screenshot_3.png`) and its 3 independent `SEM_*` views in Model View (`screenshot_4.png`):*
+
 ![Power BI Retail Executive Dashboard](screenshots/screenshot_3.png)
 
 ![Power BI Semantic Layer Model View](screenshots/screenshot_4.png)

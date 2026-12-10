@@ -1,0 +1,81 @@
+product_id,product_name,category,unit_price,cost_price
+PROD-001,Wireless Ergonomic Mouse,Electronics,34.99,16.22
+PROD-002,Mechanical Backlit Keyboard,Electronics,89.99,51.02
+PROD-003,7-in-1 USB-C Hub,Electronics,44.99,28.21
+PROD-004,Active Noise-Canceling Headphones,Electronics,149.99,71.60
+PROD-005,Portable NVMe SSD 1TB,Electronics,109.99,47.13
+PROD-006,1080p Streaming Webcam,Electronics,59.99,28.70
+PROD-007,Wi-Fi Smart Plug 4-Pack,Electronics,29.99,14.85
+PROD-008,Waterproof Bluetooth Speaker,Electronics,54.99,34.26
+PROD-009,Fast Wireless Charging Pad,Electronics,24.99,14.17
+PROD-010,27-Inch IPS Desk Monitor,Electronics,249.99,155.21
+PROD-011,True Wireless Earbuds,Electronics,79.99,43.90
+PROD-012,65W GaN Dual-Port Charger,Electronics,39.99,22.11
+PROD-013,Smart LED Desk Lamp,Electronics,49.99,28.44
+PROD-014,Braided USB-C Cable 2-Pack,Electronics,16.99,8.32
+PROD-015,Stainless Steel French Press,Home & Kitchen,32.99,18.51
+PROD-016,Gooseneck Electric Kettle,Home & Kitchen,64.99,44.04
+PROD-017,12-Inch Cast Iron Skillet,Home & Kitchen,39.99,22.43
+PROD-018,Digital Countertop Air Fryer,Home & Kitchen,119.99,74.01
+PROD-019,Glass Food Storage Set 10-Pc,Home & Kitchen,36.99,22.85
+PROD-020,Matte Ceramic Mug Set 4-Pc,Home & Kitchen,28.99,15.50
+PROD-021,8-Inch Forged Chef Knife,Home & Kitchen,74.99,35.76
+PROD-022,High-Speed Countertop Blender,Home & Kitchen,94.99,50.40
+PROD-023,Bamboo Cutting Board Set,Home & Kitchen,26.99,16.50
+PROD-024,Linen Throw Blanket,Home & Kitchen,45.00,26.55
+PROD-025,HEPA Bedroom Air Purifier,Home & Kitchen,139.99,67.81
+PROD-026,Digital Kitchen Scale,Home & Kitchen,19.99,12.94
+PROD-027,Cotton Waffle Bath Towel Set,Home & Kitchen,52.00,22.28
+PROD-028,Silicone Baking Mat 3-Pack,Home & Kitchen,15.99,7.81
+PROD-029,Organic Cotton Crewneck Tee,Apparel,24.99,16.10
+PROD-030,Classic Stretch Denim Jacket,Apparel,84.99,37.62
+PROD-031,Cushioned Running Socks 3-Pack,Apparel,18.99,12.25
+PROD-032,Heavyweight Fleece Hoodie,Apparel,58.00,26.13
+PROD-033,Slim Tapered Chino Pants,Apparel,64.50,40.71
+PROD-034,Merino Wool Knit Beanie,Apparel,29.00,13.76
+PROD-035,Packable Rain Windbreaker,Apparel,74.99,45.88
+PROD-036,Lightweight Athletic Shorts,Apparel,34.00,20.37
+PROD-037,Oxford Button-Down Shirt,Apparel,54.00,34.77
+PROD-038,Seamless Ribbed Tank Top,Apparel,22.00,12.73
+PROD-039,Quilted Puffer Vest,Apparel,69.99,37.19
+PROD-040,Canvas Everyday Tote Bag,Apparel,32.00,18.57
+PROD-041,Polarized Classic Sunglasses,Apparel,42.00,26.21
+PROD-042,Leather Dress Belt,Apparel,38.00,24.00
+PROD-043,Non-Slip Cork Yoga Mat,Sports & Outdoors,48.99,30.84
+PROD-044,Insulated Stainless Bottle 32oz,Sports & Outdoors,29.99,17.04
+PROD-045,Fabric Resistance Bands Set,Sports & Outdoors,24.99,13.95
+PROD-046,Adjustable Neoprene Dumbbells Pair,Sports & Outdoors,68.00,39.11
+PROD-047,Rechargeable Camping Lantern,Sports & Outdoors,34.99,16.23
+PROD-048,Carbon Fiber Trekking Poles,Sports & Outdoors,64.99,43.84
+PROD-049,Weighted Speed Jump Rope,Sports & Outdoors,19.99,9.92
+PROD-050,High-Density Foam Roller,Sports & Outdoors,27.99,15.92
+PROD-051,25L Waterproof Daypack,Sports & Outdoors,59.99,40.05
+PROD-052,Microfiber Travel Towel,Sports & Outdoors,21.50,11.91
+PROD-053,Compact Folding Camp Chair,Sports & Outdoors,49.99,32.70
+PROD-054,Insulated Soft Cooler Bag,Sports & Outdoors,44.00,27.81
+PROD-055,Bike Front & Rear Light Set,Sports & Outdoors,26.99,12.29
+PROD-056,Vitamin C Brightening Serum,Beauty & Personal Care,28.99,17.83
+PROD-057,Gentle Hydrating Facial Cleanser,Beauty & Personal Care,18.50,9.75
+PROD-058,Sonic Rechargeable Toothbrush,Beauty & Personal Care,69.99,30.47
+PROD-059,Broad Spectrum Mineral SPF 50,Beauty & Personal Care,22.00,10.83
+PROD-060,Ionic Compact Hair Dryer,Beauty & Personal Care,59.99,35.43
+PROD-061,Precision Cordless Beard Trimmer,Beauty & Personal Care,44.99,27.10
+PROD-062,Shea Butter Lip Balm 4-Pack,Beauty & Personal Care,12.99,5.90
+PROD-063,Ceramide Daily Hand Cream,Beauty & Personal Care,14.99,6.87
+PROD-064,Niacinamide Barrier Moisturizer,Beauty & Personal Care,26.00,13.10
+PROD-065,Silicone Scalp Massager Brush,Beauty & Personal Care,11.99,5.81
+PROD-066,Exfoliating Body Scrub,Beauty & Personal Care,19.99,12.78
+PROD-067,Silk Sleep Eye Mask,Beauty & Personal Care,24.00,12.53
+PROD-068,Travel Toiletry Dopp Kit,Beauty & Personal Care,31.50,14.39
+PROD-069,Hardcover Dotted Journal A5,Office & Stationery,16.99,9.93
+PROD-070,Fine-Point Gel Pen Set 12-Ct,Office & Stationery,14.49,8.45
+PROD-071,Bamboo Desktop Organizer,Office & Stationery,32.99,17.07
+PROD-072,Aluminum Riser Monitor Stand,Office & Stationery,46.99,20.66
+PROD-073,Extended Felt Desk Mat,Office & Stationery,24.99,15.66
+PROD-074,Magnetic Dry-Erase Markers 8-Ct,Office & Stationery,12.99,8.05
+PROD-075,Padded Laptop Sleeve 14-Inch,Office & Stationery,27.99,14.69
+PROD-076,Anti-Fatigue Standing Desk Mat,Office & Stationery,54.99,33.82
+PROD-077,Wire Mesh File Tray 3-Tier,Office & Stationery,29.99,18.01
+PROD-078,Brass Page Flags & Clips Set,Office & Stationery,11.49,7.45
+PROD-079,Weekly Tear-Off Desk Planner,Office & Stationery,15.99,8.61
+PROD-080,Adjustable Aluminum Tablet Stand,Office & Stationery,23.99,13.12
